@@ -1,0 +1,34 @@
+import java.util.*;
+
+class Veiculo{
+  String marca;
+  String modelo;
+
+  void mostrarVeiculo(){
+    System.out.println("Marca: " + marca);
+    System.out.println("Modelo: " + modelo);
+  }
+}
+
+class Carro extends Veiculo{
+  int portas;
+
+  void mostrarQuantidadePortas() {
+    System.out.println("Portas: " + portas);
+    
+  }
+}
+
+public class Main {
+    public static void main(String[] args){
+      Carro c= new Carro();
+
+      c.marca = "Dodge";
+      c.modelo = "SRT Challenger Demon";
+      c.portas = 4;
+      
+      c.mostrarVeiculo();
+      c.mostrarQuantidadePortas();
+
+    }
+}
