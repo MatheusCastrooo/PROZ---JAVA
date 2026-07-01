@@ -1,0 +1,34 @@
+import java.util.*;
+
+class Produto{
+  String nome;
+  double preço;
+
+  void mostrarProduto(){
+    System.out.println("Produto: " + nome);
+    System.out.println("Preço: R$ " + preço);
+  }
+}
+
+class ProdutoEletronico extends Produto{
+  int garantia;
+
+  void mostrarGarantia() {
+    System.out.println("Garantia: " + garantia);
+    
+  }
+}
+
+public class Main {
+    public static void main(String[] args){
+      ProdutoEletronico pe= new ProdutoEletronico();
+
+      pe.nome = "PlayStation 5";
+      pe.preço = 4000;
+      pe.garantia = 6;
+      
+      pe.mostrarProduto();
+      pe.mostrarGarantia();
+
+    }
+}
